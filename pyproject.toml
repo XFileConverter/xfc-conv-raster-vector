@@ -1,6 +1,6 @@
 [project]
 name = "xfc-conv-raster-vector"
-version = "1.0.0"
+version = "1.0.1"
 description = "A converter between raster (xfc/raster) and vector (xfc/vector) images."
 readme = "README.md"
 license = "MIT"
