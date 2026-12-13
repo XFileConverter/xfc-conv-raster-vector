@@ -38,6 +38,8 @@ platforms = ["linux", "macos", "windows"]
 
 [tool.xfc.requires]
 "xfc.core" = ">=1.0,<2"
+"fmt.raster" = ">=1.0,<2"
+"fmt.vector" = ">=1.0,<2"
 
 [tool.xfc.converter]
 entry = "xfc_conv_raster_vector.plugin:RasterVectorConverter"
@@ -65,6 +67,11 @@ entry = "xfc_conv_raster_vector.plugin:RasterVectorConverter"
 # schema-version = 1
 # [tool.xfc.config.fields]
 # example = { type = "int", default = 1, label = "Example setting" }
+
+[[tool.xfc.conversions]]
+from = ["xfc/raster"]
+to = ["xfc/vector"]
+cost = 10
 
 [tool.ruff]
 line-length = 100
