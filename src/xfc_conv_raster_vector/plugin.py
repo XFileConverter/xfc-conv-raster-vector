@@ -31,7 +31,7 @@ class RasterVectorConverter(Converter):
 
         for i in range(len(r.frames)):
             svg_frame_body = "".join(
-                f'<rect x="{x}" y="{y}" width="1" height="1" fill=rgb({r}, {g}, {b}, {a / 255.0})/>'
+                f'<rect x="{x}" y="{y}" width="1" height="1" fill=rgba({r}, {g}, {b}, {a / 255.0})/>'
                 for x, y, (r, g, b, a) in iter_rgba(r, frame=0)
             )
 
